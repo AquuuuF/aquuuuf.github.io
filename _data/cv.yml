@@ -1,0 +1,9 @@
+cv:
+  name: Yufei Peng
+  label: Department of Computer Science, Hong Kong Baptist University
+  email: csyfpeng@comp.hkbu.edu.hk
+  sections:
+    Research interests:
+      - Long-tailed visual recognition
+      - Representation learning
+      - Adaptation of vision–language foundation models

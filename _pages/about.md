@@ -1,0 +1,20 @@
+---
+layout: about
+title: About
+permalink: /
+subtitle: Department of Computer Science, Hong Kong Baptist University
+selected_papers: true
+social: true
+announcements:
+  enabled: true
+  scrollable: true
+  limit: 5
+latest_posts:
+  enabled: true
+  scrollable: true
+  limit: 3
+---
+
+I study how visual recognition models can learn from **long-tailed data**, where a few classes account for most training images and many classes have only a handful of examples.
+
+My research focuses on learning better visual representations for classes with limited data and adapting vision–language foundation models to imbalanced datasets. In recent work, I have used class-level statistics to guide representation learning and textual descriptions to provide semantic guidance during fine-tuning.
