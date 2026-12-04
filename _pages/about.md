@@ -3,6 +3,11 @@ layout: about
 title: About
 permalink: /
 subtitle: Department of Computer Science, Hong Kong Baptist University
+profile:
+  align: right
+  image: profile.webp
+  alt: Yufei Peng beneath yellow blossoms
+  image_circular: false
 selected_papers: true
 social: true
 announcements:
