@@ -103,6 +103,10 @@ html[data-theme="dark"] {
   color: #fff !important;
 }
 
+.publications ol.bibliography li .abbr abbr.badge > div {
+  color: inherit;
+}
+
 .news th time {
   white-space: nowrap;
 }
