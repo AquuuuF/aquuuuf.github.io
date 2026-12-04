@@ -347,7 +347,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [PENG]
+  last_name: [Peng, PENG]
   first_name: [Yufei, Y.]
 
   style: apa

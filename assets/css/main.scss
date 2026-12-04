@@ -121,3 +121,8 @@ html[data-theme="dark"] {
     max-width: min(100%, 16rem);
   }
 }
+
+.publications ol.bibliography li .author > em {
+  font-weight: 700;
+  border-bottom: 0;
+}
