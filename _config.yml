@@ -5,13 +5,13 @@
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Yufei
 middle_name:
-last_name: Peng
+last_name: PENG
 description: >-
-  Yufei Peng's academic homepage. Research on long-tailed visual recognition,
+  Yufei PENG's academic homepage. Research on long-tailed visual recognition,
   representation learning, and vision–language foundation models.
 footer_text: >-
   Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
-keywords: Yufei Peng, long-tailed visual recognition, computer vision, representation learning
+keywords: Yufei PENG, long-tailed visual recognition, computer vision, representation learning
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 📘 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -347,7 +347,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Peng]
+  last_name: [PENG]
   first_name: [Yufei, Y.]
 
   style: apa
