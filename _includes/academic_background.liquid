@@ -44,7 +44,7 @@
       {% for entry in cv_sections.Awards %}
         <li>
           <span>
-            <strong>{{ entry.title | escape }}</strong>{% if entry.awarder %}
+            <strong class="home-award-title">{{ entry.title | escape }}</strong>{% if entry.awarder %}
               <span class="home-award-organization"> · {{ entry.awarder | escape }}</span>
             {% endif %}
           </span>
