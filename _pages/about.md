@@ -9,6 +9,7 @@ profile:
   alt: Yufei Peng beneath yellow blossoms
   image_circular: false
 selected_papers: true
+academic_background: true
 social: true
 announcements:
   enabled: true
@@ -20,11 +21,7 @@ latest_posts:
   limit: 3
 ---
 
-I study how visual recognition models can learn from **long-tailed data**, where a few classes account for most training images and many classes have only a handful of examples.
+I am a PhD student in Computer Science at Hong Kong Baptist University.
+I received my M.Phil. and B.Sc. in Electronic Engineering from Xidian University.
 
-My research focuses on learning better visual representations for classes with limited data and adapting vision–language foundation models to imbalanced datasets. In recent work, I have used class-level statistics to guide representation learning and textual descriptions to provide semantic guidance during fine-tuning.
-
-[Education]({{ '/cv/#education' | relative_url }}) ·
-[Awards]({{ '/cv/#awards' | relative_url }}) ·
-[Patents]({{ '/cv/#patents' | relative_url }}) ·
-[Project Experience]({{ '/projects/' | relative_url }})
+[**Google Scholar ↗**](https://scholar.google.com/citations?user=WUhPiGgAAAAJ)

@@ -65,6 +65,10 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    {% if page.academic_background %}
+      {% include academic_background.liquid %}
+    {% endif %}
+
     <!-- Social -->
     {% if page.social %}
       <div class="social">
