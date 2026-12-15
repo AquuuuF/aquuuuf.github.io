@@ -39,16 +39,15 @@
   <section class="home-background" id="honors-awards" aria-labelledby="honors-awards-heading">
     <div class="home-background-heading">
       <h2 id="honors-awards-heading">Honors &amp; awards</h2>
-      <a href="{{ '/cv/#awards' | relative_url }}">Award details ↗</a>
     </div>
     <ul class="home-awards">
       {% for entry in cv_sections.Awards %}
         <li>
-          {% if entry.url %}
-            <a class="home-award-title" href="{{ entry.url | escape }}">{{ entry.title | escape }}</a>
-          {% else %}
-            <span class="home-award-title">{{ entry.title | escape }}</span>
-          {% endif %}
+          <span>
+            <strong>{{ entry.title | escape }}</strong>{% if entry.awarder %}
+              <span class="home-award-organization"> · {{ entry.awarder | escape }}</span>
+            {% endif %}
+          </span>
           <span class="home-entry-date">{{ entry.date | default: entry.summary | escape }}</span>
         </li>
       {% endfor %}

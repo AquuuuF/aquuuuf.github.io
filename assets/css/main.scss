@@ -332,6 +332,10 @@ body:has(.medium-zoom-image--opened[src*="/assets/img/profile.webp"]) .medium-zo
   gap: 0.65rem;
   padding-block: 0.22rem;
 
+  .home-award-organization {
+    font-weight: 400;
+  }
+
   .home-entry-date {
     flex-shrink: 0;
     text-align: end;
