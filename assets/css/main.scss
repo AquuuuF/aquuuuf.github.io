@@ -107,7 +107,11 @@ html[data-theme="dark"] {
   color: inherit;
 }
 
-.publications .journal-impact-factor {
+#peng2026sage > .periodical:has(> em) {
+  display: inline;
+}
+
+#peng2026sage > .periodical:has(> em) + .periodical {
   display: inline-block;
   margin-inline-start: 0.35em;
   padding: 0.08em 0.36em;
