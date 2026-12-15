@@ -24,6 +24,10 @@ cv:
         start_date: '2015-09'
         end_date: '2019-06'
     Awards:
+      - title: RPg Research Performance Award
+        awarder: Department of Computer Science, Hong Kong Baptist University
+        date: '2026/27'
+        url: 'https://www.comp.hkbu.edu.hk/v1/?pid=48'
       - title: Excellent Teaching Assistant Performance Awards
         awarder: Hong Kong Baptist University
         summary: 2022/23, 2023/24, and 2024/25
