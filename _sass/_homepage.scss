@@ -67,9 +67,13 @@
 
 .home-hero-heading {
   grid-area: heading;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 1.75rem;
 
   .post-title {
-    margin: 0 0 0.55rem;
+    margin: 0;
     color: var(--site-ink);
     font-family: var(--site-serif);
     font-size: clamp(2.15rem, 5vw, 3.4rem);
@@ -79,6 +83,7 @@
   }
 
   .desc {
+    flex-basis: 100%;
     margin: 0;
     color: var(--site-clay);
     font-size: 0.87rem;
@@ -188,7 +193,7 @@
   font-weight: 600;
 }
 
-.home-intro .home-scholar {
+.home-hero-heading .home-scholar {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
