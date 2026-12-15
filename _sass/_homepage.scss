@@ -154,7 +154,7 @@
 }
 
 .home-tail-chart {
-  flex: 0 1 11rem;
+  flex: 0 1 14rem;
   margin: 0;
   padding: 0.55rem 0.6rem;
   border: 1px solid var(--site-line);
@@ -354,8 +354,10 @@
   }
 
   .home-tail-chart {
-    width: min(100%, 9.75rem);
-    margin-top: 0.65rem;
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: min(100%, 14rem);
+    margin: 0.65rem 0;
   }
 
 }
