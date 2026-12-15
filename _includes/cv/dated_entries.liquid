@@ -1,24 +1,30 @@
-<ul class="cv-dated-entries">
+<ul class="card-text font-weight-light list-group list-group-flush">
   {% for item in include.items %}
-    <li>
-      <div class="cv-years">
-        {% for year in item.years %}
-          <span>{{ year | escape }}</span>
-        {% else %}
-          <span>{{ item.date | escape }}</span>
-        {% endfor %}
-      </div>
-      <div>
-        {% assign title = item.title | default: item.name %}
-        <strong>
-          {% if item.url %}
-            <a href="{{ item.url | escape }}">{{ title | escape }}</a>
-          {% else %}
-            {{ title | escape }}
-          {% endif %}
-        </strong>
-        {% if item.awarder %}<p>{{ item.awarder | escape }}</p>{% endif %}
-        {% if item.summary %}<p>{{ item.summary | escape }}</p>{% endif %}
+    <li class="list-group-item">
+      <div class="row">
+        <div class="col-xs-2 col-sm-2 col-md-2 text-center date-column">
+          <table class="table-cv">
+            <tbody>
+              {% assign dates = item.years %}
+              {% unless dates %}{% assign dates = item.date | split: ',' %}{% endunless %}
+              {% for date_text in dates %}
+                {% assign parts = date_text | split: '/' %}
+                <tr>
+                  <td>
+                    <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">
+                      {{- parts.first -}}
+                      {%- if parts.size == 2 %} - {{ parts.first | slice: 0, 2 }}{{ parts.last }}{% endif -%}
+                    </span>
+                  </td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+          <h6 class="title font-weight-bold ml-1 ml-md-4">{{ item.title | default: item.name | escape }}</h6>
+          <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ item.awarder | default: item.summary | escape }}</h6>
+        </div>
       </div>
     </li>
   {% endfor %}
