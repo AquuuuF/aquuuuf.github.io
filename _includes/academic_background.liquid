@@ -43,7 +43,7 @@
             <span class="home-award-organization"> · {{ entry.awarder | escape }}</span>
           {% endif %}
         </span>
-        <span class="entry-date">{{ entry.date | default: entry.summary | escape }}</span>
+        <span class="entry-date">{% if entry.years %}{{ entry.years | array_to_sentence_string }}{% else %}{{ entry.date | escape }}{% endif %}</span>
       </li>
     {% endfor %}
   </ul>

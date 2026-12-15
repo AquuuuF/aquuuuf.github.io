@@ -1,0 +1,25 @@
+<ul class="cv-dated-entries">
+  {% for item in include.items %}
+    <li>
+      <div class="cv-years">
+        {% for year in item.years %}
+          <span>{{ year | escape }}</span>
+        {% else %}
+          <span>{{ item.date | escape }}</span>
+        {% endfor %}
+      </div>
+      <div>
+        {% assign title = item.title | default: item.name %}
+        <strong>
+          {% if item.url %}
+            <a href="{{ item.url | escape }}">{{ title | escape }}</a>
+          {% else %}
+            {{ title | escape }}
+          {% endif %}
+        </strong>
+        {% if item.awarder %}<p>{{ item.awarder | escape }}</p>{% endif %}
+        {% if item.summary %}<p>{{ item.summary | escape }}</p>{% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>

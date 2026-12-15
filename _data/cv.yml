@@ -4,9 +4,7 @@ cv:
   email: csyfpeng@comp.hkbu.edu.hk
   sections:
     Research interests:
-      - Long-tailed visual recognition
-      - Representation learning
-      - Adaptation of vision–language foundation models
+      - bullet: Computer vision, long-tailed learning
     Education:
       - institution: Hong Kong Baptist University
         degree: PhD student
@@ -30,7 +28,7 @@ cv:
         url: 'https://www.comp.hkbu.edu.hk/v1/?pid=48'
       - title: Excellent Teaching Assistant Performance Awards
         awarder: Hong Kong Baptist University
-        summary: 2022/23, 2023/24, and 2024/25
+        years: ['2022/23', '2023/24', '2024/25']
       - title: Social Scholarship
         awarder: Xidian University
         date: '2020'
