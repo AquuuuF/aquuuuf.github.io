@@ -107,6 +107,19 @@ html[data-theme="dark"] {
   color: inherit;
 }
 
+.publications .journal-impact-factor {
+  display: inline-block;
+  margin-inline-start: 0.35em;
+  padding: 0.08em 0.36em;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.18rem;
+  color: var(--global-theme-color);
+  font-size: 0.78em;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
 .news th time {
   white-space: nowrap;
 }
