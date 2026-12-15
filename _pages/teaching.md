@@ -8,7 +8,7 @@ nav_order: 6
 
 {% if site.teachings.size == 0 %}
 
-Course information and teaching materials will appear here.
+<p class="site-empty">Course information and teaching materials will appear here.</p>
 
 {% else %}
 

@@ -7,13 +7,11 @@ nav_order: 4
 horizontal: false
 ---
 
-{% assign project_experience = site.data.cv.cv.sections['Project Experience'] %}
+{% assign project_experience = site.data.cv.cv.sections.Projects %}
 {% if project_experience.size > 0 %}
-<ul class="list-group list-group-flush mb-4">
-  {% for entry in project_experience %}
-    <li class="list-group-item">{{ entry.bullet | markdownify | remove: '<p>' | remove: '</p>' }}</li>
-  {% endfor %}
-</ul>
+<div class="site-projects mb-4">
+  {% include project_experience.liquid projects=project_experience %}
+</div>
 {% endif %}
 
 {% if site.projects.size > 0 %}

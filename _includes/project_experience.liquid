@@ -1,0 +1,9 @@
+<ul class="experience-list">
+  {% for project in include.projects %}
+    <li>
+      <p class="entry-date">{{ project.date | escape }}</p>
+      <h4 class="experience-title">{{ project.name | escape }}</h4>
+      <p>{{ project.summary | escape }}</p>
+    </li>
+  {% endfor %}
+</ul>

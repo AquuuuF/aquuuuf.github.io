@@ -7,10 +7,10 @@
   <div class="home-experience-grid">
     <div>
       <h3>Education</h3>
-      <ol class="home-timeline">
+      <ol class="experience-list">
         {% for entry in cv_sections.Education %}
           <li>
-            <p class="home-entry-date">
+            <p class="entry-date">
               <time datetime="{{ entry.start_date }}">{{ entry.start_date | replace: '-', '.' }}</time>
               &ndash;
               {% if entry.end_date == 'Present' %}
@@ -19,19 +19,15 @@
                 <time datetime="{{ entry.end_date }}">{{ entry.end_date | replace: '-', '.' }}</time>
               {% endif %}
             </p>
-            <h4>{{ entry.degree | escape }} in {{ entry.area | escape }}</h4>
+            <h4 class="experience-title">{{ entry.degree | escape }} in {{ entry.area | escape }}</h4>
             <p>{{ entry.institution | escape }}</p>
           </li>
         {% endfor %}
       </ol>
     </div>
     <div>
-      <h3>Project experience</h3>
-      <ul class="home-timeline home-projects">
-        {% for entry in cv_sections['Project Experience'] %}
-          <li>{{ entry.bullet | markdownify }}</li>
-        {% endfor %}
-      </ul>
+      <h3 id="project-experience">Project experience</h3>
+      {% include project_experience.liquid projects=cv_sections.Projects %}
     </div>
   </div>
 </section>
@@ -47,7 +43,7 @@
             <span class="home-award-organization"> · {{ entry.awarder | escape }}</span>
           {% endif %}
         </span>
-        <span class="home-entry-date">{{ entry.date | default: entry.summary | escape }}</span>
+        <span class="entry-date">{{ entry.date | default: entry.summary | escape }}</span>
       </li>
     {% endfor %}
   </ul>

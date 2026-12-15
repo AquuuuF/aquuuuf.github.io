@@ -16,13 +16,14 @@ pagination:
     after: 3 # The number of links after the current page
 ---
 
+<div class="post blog-page">
+
 {% if site.posts.size == 0 %}
-
-Research notes will appear here.
-
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+  </header>
+  <p class="site-empty">Research notes will appear here.</p>
 {% else %}
-
-<div class="post">
 
 {% assign blog_name_size = site.blog_name | size %}
 {% assign blog_description_size = site.blog_description | size %}
@@ -199,6 +200,6 @@ Research notes will appear here.
 {% include pagination.liquid %}
 {% endif %}
 
-</div>
-
 {% endif %}
+
+</div>

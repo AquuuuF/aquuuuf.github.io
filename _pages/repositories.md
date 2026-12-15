@@ -8,7 +8,7 @@ nav_order: 5
 
 {% if site.data.repositories.github_users == nil and site.data.repositories.github_repos == nil %}
 
-Public code repositories will appear here.
+<p class="site-empty">Public code repositories will appear here.</p>
 
 {% else %}
 

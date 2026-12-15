@@ -56,8 +56,10 @@ cv:
       - bullet: >-
           **Infrared Image Data Conversion Method Based on Target Characteristics** (CN111784740A).
           C. Tian, Y. Wang, Z. Liu, D. Deng, H. Zhou, Z. Song, Z. Zhang, Y. Ding, and <u>Y. Peng</u>.
-    Project Experience:
-      - bullet: >-
-          **Millimeter-Wave Image Recognition** (2020/21) — Main contributor, algorithm design.
-      - bullet: >-
-          **Construction of Signal Power Integrity Simulation Model Base** (2019/20) — Main contributor, algorithm design.
+    Projects:
+      - name: Millimeter-Wave Image Recognition
+        date: '2020/21'
+        summary: Main contributor, algorithm design.
+      - name: Construction of Signal Power Integrity Simulation Model Base
+        date: '2019/20'
+        summary: Main contributor, algorithm design.

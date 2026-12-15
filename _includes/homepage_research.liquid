@@ -4,7 +4,10 @@
     adaptation of vision–language models. In long-tailed datasets, a few classes have many training images,
     while most have very few. My work aims to improve recognition for classes with limited examples.
   </p>
-  <figure class="home-tail-chart" role="img" aria-label="Illustrative long-tailed distribution. A few head classes have many training images and many tail classes have few.">
+  <figure class="home-tail-chart" role="img" aria-label="A dinosaur with a very long tapering tail above a bar chart. A few head classes have many training images, followed by many tail classes with few training images each.">
+    <div class="home-dinosaur" aria-hidden="true">
+      <img src="{{ '/assets/img/long-tail-dinosaur.png' | relative_url }}" alt="" decoding="async">
+    </div>
     <div class="home-chart-label" aria-hidden="true">Images per class</div>
     <div class="home-tail-bars" aria-hidden="true">
       {% assign heights = '100,78,59,43,33,26,20,16,13,11,9,8,7,6,5,5,4,4' | split: ',' %}
