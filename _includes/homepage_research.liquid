@@ -6,9 +6,26 @@
     training data. I am also interested in how class imbalance affects the detection of rare
     events across different tasks.
   </p>
-  <figure class="home-tail-chart" role="img" aria-label="A dinosaur with a very long tapering tail above a bar chart. A few head classes have many training images, followed by many tail classes with few training images each.">
-    <div class="home-chart-label" aria-hidden="true">Images per class</div>
-    <img class="home-dinosaur" data-zoomable src="{{ '/assets/img/long-tail-seated.png' | relative_url }}" alt="" decoding="async">
-    <figcaption aria-hidden="true"><span>Head classes</span><span>Tail classes</span></figcaption>
-  </figure>
+  <button type="button" class="home-tail-chart" aria-haspopup="dialog" aria-controls="tail-detail" aria-label="Enlarge the long-tailed distribution chart">
+    <span class="home-chart-label">Images per class</span>
+    <img class="home-dinosaur" src="{{ '/assets/img/long-tail-seated.png' | relative_url }}" alt="A dinosaur’s long tail follows the decreasing number of images per class." decoding="async">
+    <span class="home-chart-caption"><span>Head classes</span><span>Tail classes</span></span>
+  </button>
+  <dialog id="tail-detail" aria-label="Long-tailed distribution">
+    <button type="button" class="home-tail-chart" aria-label="Close enlarged chart"></button>
+  </dialog>
 </div>
+<script>
+  (() => {
+    const detail = document.getElementById('tail-detail');
+    const trigger = detail.previousElementSibling;
+    const enlarged = detail.querySelector('button');
+    trigger.addEventListener('click', () => {
+      if (!enlarged.childElementCount) {
+        enlarged.replaceChildren(...Array.from(trigger.children, child => child.cloneNode(true)));
+      }
+      detail.showModal();
+    });
+    detail.addEventListener('click', () => detail.close());
+  })();
+</script>
