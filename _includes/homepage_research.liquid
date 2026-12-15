@@ -1,0 +1,17 @@
+<div class="home-research">
+  <p>
+    <strong>Research interests.</strong> I study long-tailed visual recognition, representation learning, and the
+    adaptation of vision–language models. In long-tailed datasets, a few classes have many training images,
+    while most have very few. My work aims to improve recognition for classes with limited examples.
+  </p>
+  <figure class="home-tail-chart" role="img" aria-label="Illustrative long-tailed distribution. A few head classes have many training images and many tail classes have few.">
+    <div class="home-chart-label" aria-hidden="true">Images per class</div>
+    <div class="home-tail-bars" aria-hidden="true">
+      {% assign heights = '100,78,59,43,33,26,20,16,13,11,9,8,7,6,5,5,4,4' | split: ',' %}
+      {% for height in heights %}
+        <span style="--bar-height: {{ height }}%"></span>
+      {% endfor %}
+    </div>
+    <figcaption aria-hidden="true"><span>Head classes</span><span>Tail classes</span></figcaption>
+  </figure>
+</div>

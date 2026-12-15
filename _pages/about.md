@@ -24,4 +24,10 @@ latest_posts:
 I am a PhD student in Computer Science at Hong Kong Baptist University.
 I received my M.Phil. and B.Sc. in Electronic Engineering from Xidian University.
 
-[**Google Scholar ↗**](https://scholar.google.com/citations?user=WUhPiGgAAAAJ)
+{% include homepage_research.liquid %}
+
+<a class="home-scholar" href="https://scholar.google.com/citations?user=WUhPiGgAAAAJ">
+  <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+  <span>Google Scholar</span>
+  <span aria-hidden="true">↗</span>
+</a>

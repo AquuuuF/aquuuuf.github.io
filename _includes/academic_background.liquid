@@ -1,54 +1,52 @@
 {% assign cv_sections = site.data.cv.cv.sections %}
-<section class="home-background" id="education-experience" aria-labelledby="education-experience-heading">
-  <h2 id="education-experience-heading">Education &amp; experience</h2>
-  <div class="home-experience-grid">
-    <div>
-      <h3>Education</h3>
-      <ol class="home-timeline">
-        {% for entry in cv_sections.Education %}
-          <li>
-            <p class="home-entry-date">
-              <time datetime="{{ entry.start_date }}">{{ entry.start_date | replace: '-', '.' }}</time>
-              &ndash;
-              {% if entry.end_date == 'Present' %}
-                Present
-              {% else %}
-                <time datetime="{{ entry.end_date }}">{{ entry.end_date | replace: '-', '.' }}</time>
-              {% endif %}
-            </p>
-            <h4>{{ entry.degree | escape }} in {{ entry.area | escape }}</h4>
-            <p>{{ entry.institution | escape }}</p>
-          </li>
-        {% endfor %}
-      </ol>
-    </div>
-    <div>
-      <h3>Project experience</h3>
-      <ul class="home-timeline">
-        {% for entry in cv_sections['Project Experience'] %}
-          <li>{{ entry.bullet | markdownify }}</li>
-        {% endfor %}
-      </ul>
+<div class="home-background-grid">
+  <section class="home-background" id="education-experience" aria-labelledby="education-experience-heading">
+    <div class="home-background-heading">
+      <h2 id="education-experience-heading">Education &amp; experience</h2>
       <a href="{{ '/cv/#patents' | relative_url }}">Patents ↗</a>
     </div>
-  </div>
-</section>
-
-<section class="home-background" id="honors-awards" aria-labelledby="honors-awards-heading">
-  <h2 id="honors-awards-heading">Honors &amp; awards</h2>
-  <ul class="home-awards">
-    {% for entry in cv_sections.Awards %}
-      <li>
-        <span class="home-entry-date">{{ entry.date | default: entry.summary | escape }}</span>
-        <div>
-          {% if entry.url %}
-            <a class="home-award-title" href="{{ entry.url | escape }}">{{ entry.title | escape }}</a>
-          {% else %}
-            <span class="home-award-title">{{ entry.title | escape }}</span>
-          {% endif %}
-          <p class="home-awarder">{{ entry.awarder | escape }}</p>
-        </div>
-      </li>
-    {% endfor %}
-  </ul>
-</section>
+    <div class="home-experience-grid">
+      <div>
+        <h3>Education</h3>
+        <ol class="home-timeline">
+          {% for entry in cv_sections.Education %}
+            <li>
+              <p class="home-entry-date">
+                <time datetime="{{ entry.start_date }}">{{ entry.start_date | replace: '-', '.' }}</time>
+                &ndash;
+                {% if entry.end_date == 'Present' %}
+                  Present
+                {% else %}
+                  <time datetime="{{ entry.end_date }}">{{ entry.end_date | replace: '-', '.' }}</time>
+                {% endif %}
+              </p>
+              <h4>{{ entry.degree | escape }} in {{ entry.area | escape }}</h4>
+              <p>{{ entry.institution | escape }}</p>
+            </li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div>
+        <h3>Project experience</h3>
+        <ul class="home-timeline home-projects">
+          {% for entry in cv_sections['Project Experience'] %}
+            <li>{{ entry.bullet | markdownify }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="home-background" id="honors-awards" aria-labelledby="honors-awards-heading">
+    <div class="home-background-heading">
+      <h2 id="honors-awards-heading">Honors &amp; awards</h2>
+    </div>
+    {% assign featured_awards = 4 %}
+    {% include home_awards.liquid items=cv_sections.Awards limit=featured_awards offset=0 %}
+    {% if cv_sections.Awards.size > featured_awards %}
+      <details class="home-awards-more">
+        <summary>{{ cv_sections.Awards.size | minus: featured_awards }} earlier awards</summary>
+        {% include home_awards.liquid items=cv_sections.Awards offset=featured_awards %}
+      </details>
+    {% endif %}
+  </section>
+</div>
