@@ -1,5 +1,5 @@
 {% assign cv_sections = site.data.cv.cv.sections %}
-<div class="home-background-grid">
+<div class="home-background-sections">
   <section class="home-background" id="education-experience" aria-labelledby="education-experience-heading">
     <div class="home-background-heading">
       <h2 id="education-experience-heading">Education &amp; experience</h2>
@@ -39,14 +39,19 @@
   <section class="home-background" id="honors-awards" aria-labelledby="honors-awards-heading">
     <div class="home-background-heading">
       <h2 id="honors-awards-heading">Honors &amp; awards</h2>
+      <a href="{{ '/cv/#awards' | relative_url }}">Award details ↗</a>
     </div>
-    {% assign featured_awards = 4 %}
-    {% include home_awards.liquid items=cv_sections.Awards limit=featured_awards offset=0 %}
-    {% if cv_sections.Awards.size > featured_awards %}
-      <details class="home-awards-more">
-        <summary>{{ cv_sections.Awards.size | minus: featured_awards }} earlier awards</summary>
-        {% include home_awards.liquid items=cv_sections.Awards offset=featured_awards %}
-      </details>
-    {% endif %}
+    <ul class="home-awards">
+      {% for entry in cv_sections.Awards %}
+        <li>
+          {% if entry.url %}
+            <a class="home-award-title" href="{{ entry.url | escape }}">{{ entry.title | escape }}</a>
+          {% else %}
+            <span class="home-award-title">{{ entry.title | escape }}</span>
+          {% endif %}
+          <span class="home-entry-date">{{ entry.date | default: entry.summary | escape }}</span>
+        </li>
+      {% endfor %}
+    </ul>
   </section>
 </div>

@@ -243,11 +243,12 @@ body:has(.medium-zoom-image--opened[src*="/assets/img/profile.webp"]) .medium-zo
   }
 }
 
-.home-background-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
+.home-background-sections {
   margin-block: 1.6rem;
+
+  > section + section {
+    margin-top: 1rem;
+  }
 
   p {
     margin: 0;
@@ -273,6 +274,12 @@ body:has(.medium-zoom-image--opened[src*="/assets/img/profile.webp"]) .medium-zo
   a {
     font-size: 0.8rem;
   }
+}
+
+.home-experience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.25rem;
 }
 
 .home-experience-grid h3 {
@@ -322,36 +329,21 @@ body:has(.medium-zoom-image--opened[src*="/assets/img/profile.webp"]) .medium-zo
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 0.5rem;
+  gap: 0.65rem;
+  padding-block: 0.22rem;
 
   .home-entry-date {
-    max-width: 5.25rem;
     flex-shrink: 0;
     text-align: end;
   }
 }
 
-.home-award-title {
-  font-weight: 600;
-}
-
-.home-awarder {
-  font-size: 0.8rem;
-}
-
-.home-awards-more {
-  margin-top: 0.4rem;
-
-  summary {
-    color: var(--global-theme-color);
-    font-size: 0.85rem;
-    cursor: pointer;
-  }
-}
-
 @media (max-width: 767px) {
-  .home-background-grid {
+  .home-experience-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 1rem;
+  }
+
+  .home-awards .home-entry-date {
+    max-width: 35%;
   }
 }
