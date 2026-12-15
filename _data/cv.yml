@@ -7,3 +7,53 @@ cv:
       - Long-tailed visual recognition
       - Representation learning
       - Adaptation of vision–language foundation models
+    Education:
+      - institution: Hong Kong Baptist University
+        degree: PhD student
+        area: Computer Science
+        start_date: '2022-09'
+        end_date: Present
+      - institution: Xidian University
+        degree: M.Phil.
+        area: Electronic Engineering
+        start_date: '2019-09'
+        end_date: '2022-06'
+      - institution: Xidian University
+        degree: B.Sc.
+        area: Electronic Engineering
+        start_date: '2015-09'
+        end_date: '2019-06'
+    Awards:
+      - title: Excellent Teaching Assistant Performance Awards
+        awarder: Hong Kong Baptist University
+        summary: 2022/23, 2023/24, and 2024/25
+      - title: Social Scholarship
+        awarder: Xidian University
+        date: '2020'
+      - title: Outstanding Postgraduate Student Award
+        awarder: Xidian University
+        date: '2019/20'
+      - title: Outstanding Graduate
+        awarder: Xidian University
+        date: '2019'
+      - title: Provincial Second Prize in the Chinese Mathematics Competitions
+        awarder: Chinese Mathematical Society
+        date: '2018'
+      - title: Third Prize in the National English Competition for College Students
+        awarder: National Collaborative Group for Foreign Language Teaching and Research in Higher Normal Institutions
+        date: '2018'
+      - title: Outstanding Student Pacesetter
+        awarder: Xidian University
+        date: '2017/18'
+      - title: National Scholarship
+        awarder: Ministry of Education of the People’s Republic of China
+        date: '2017/18'
+    Patents:
+      - bullet: >-
+          **Infrared Image Data Conversion Method Based on Target Characteristics** (CN111784740A).
+          C. Tian, Y. Wang, Z. Liu, D. Deng, H. Zhou, Z. Song, Z. Zhang, Y. Ding, and <u>Y. Peng</u>.
+    Project Experience:
+      - bullet: >-
+          **Millimeter-Wave Image Recognition** (2020/21) — Main contributor, algorithm design.
+      - bullet: >-
+          **Construction of Signal Power Integrity Simulation Model Base** (2019/20) — Main contributor, algorithm design.

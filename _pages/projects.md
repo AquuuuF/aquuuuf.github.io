@@ -7,11 +7,16 @@ nav_order: 4
 horizontal: false
 ---
 
-{% if site.projects.size == 0 %}
+{% assign project_experience = site.data.cv.cv.sections['Project Experience'] %}
+{% if project_experience.size > 0 %}
+<ul class="list-group list-group-flush mb-4">
+  {% for entry in project_experience %}
+    <li class="list-group-item">{{ entry.bullet | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+  {% endfor %}
+</ul>
+{% endif %}
 
-Project summaries and materials will appear here.
-
-{% else %}
+{% if site.projects.size > 0 %}
 
 <!-- pages/projects.md -->
 <div class="projects">
