@@ -77,7 +77,8 @@
   display: inline;
 }
 
-#peng2026sage > .periodical:has(> em) + .periodical {
+#peng2026sage > .periodical:has(> em)::after {
+  content: "IF=10.3";
   display: inline-block;
   margin-inline-start: 0.35em;
   padding: 0.08em 0.36em;
